@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information</title>
+</head>
+<body>
+
+  <!-- Experiment 1(b): Student Information Webpage -->
+  <!-- Covers: ordered/unordered lists, nested lists, tables, character entities, semantic HTML5 -->
+
+  <header>
+    <h1>Mallareddy University &ndash; Student Information</h1>
+    <nav>
+      <a href="#details">Details</a> |
+      <a href="#subjects">Subjects</a> |
+      <a href="#marks">Marks</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <hr>
+
+  <main>
+
+    <!-- Student details -->
+    <section id="details">
+      <h2>Student Details</h2>
+      <article>
+        <h3>Basic Information</h3>
+        <ul>
+          <li>Name: Shadik Shaik</li>
+          <li>Branch: B.Tech CSE (Core)</li>
+          <li>Year: 1st Year</li>
+          <li>Roll No: 26XXXXXXXX</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Nested lists -->
+    <section id="subjects">
+      <h2>Subjects (Nested List)</h2>
+      <ol>
+        <li>Semester 1
+          <ul>
+            <li>Mathematics for CS</li>
+            <li>Python Programming</li>
+            <li>Web Technologies
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li>Semester 2
+          <ul>
+            <li>Data Structures</li>
+            <li>Digital Logic</li>
+            <li>Java Programming</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Table -->
+    <section id="marks">
+      <h2>Marks Table</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>Minor-I Marks</caption>
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>Subject</th>
+            <th>Max Marks</th>
+            <th>Marks Obtained</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Mathematics for CS</td>
+            <td>30</td>
+            <td>24</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Python Programming</td>
+            <td>30</td>
+            <td>27</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Web Technologies</td>
+            <td>30</td>
+            <td>28</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="2">Total</td>
+            <td>90</td>
+            <td>79</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- Character entities -->
+    <section>
+      <h2>Character Entities</h2>
+      <p>Copyright: &copy; 2026 | Registered: &reg; | Trademark: &trade;</p>
+      <p>Less than: 5 &lt; 10 | Greater than: 10 &gt; 5 | Ampersand: A &amp; B</p>
+      <p>Quotes: &quot;Hello&quot; | Rupee: &#8377;500 | Degree: 30&deg;C</p>
+      <p>Non-breaking&nbsp;&nbsp;&nbsp;space | Arrow: &rarr; | Heart: &hearts;</p>
+    </section>
+
+  </main>
+
+  <!-- Sidebar -->
+  <aside>
+    <h2>Announcements</h2>
+    <ul>
+      <li>Minor-I exams start soon</li>
+      <li>Assignment submission this week</li>
+    </ul>
+  </aside>
+
+  <hr>
+
+  <footer id="contact">
+    <h2>Contact</h2>
+    <address>
+      Mallareddy University, Maisammaguda,<br>
+      Hyderabad, Telangana<br>
+      Email: <a href="mailto:info@example.com">info@example.com</a>
+    </address>
+    <p><small>&copy; 2026 Mallareddy University</small></p>
+  </footer>
+
+</body>
+</html>

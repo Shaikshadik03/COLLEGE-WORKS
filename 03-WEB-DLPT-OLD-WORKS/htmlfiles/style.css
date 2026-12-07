@@ -1,0 +1,16 @@
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    animation: marquee 10s linear infinite;
+    background-color: black;
+}
+
+
+
+@keyframes marquee {
+  from {
+    transform: translateX(800px);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}

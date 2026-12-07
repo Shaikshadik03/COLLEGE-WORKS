@@ -1,0 +1,26 @@
+<script>
+let a = 10, b = 20;
+
+// "COMPARISON OPERATORS (return true/false)"
+document.write((a == "10") + "<br>");       
+document.write((a === "10") + "<br>");      
+document.write((a != b) + "<br>");          
+document.write((a !== b) + "<br>");         
+document.write((a > b) + "<br>");           
+document.write((a < b) + "<br>");           
+document.write((a >= 10) + "<br>");         
+document.write((b <= 15) + "<br>");         
+
+// "LOGICAL OPERATORS"
+document.write((a < b && b > 15) + "<br>"); 
+document.write((a > b || b > 15) + "<br>"); 
+document.write((!(a < b)) + "<br>");        
+
+// "TERNARY OPERATOR"
+let age = 18;
+let result = (age >= 18) ? "Eligible to vote" : "Not eligible";
+document.write(result + "<br>"); 
+
+let max = (a > b) ? a : b;
+document.write("Max = " + max + "<br>"); 
+</script>

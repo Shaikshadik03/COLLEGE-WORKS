@@ -1,0 +1,71 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>CHANGE THE CSS STYLE</h1>
+    <H1>HIDE AND DISPLAY CONTENT</H1>
+        <h3 id="hide-display"> this exampledemonstrates hide and display of content </h3>
+    <button type="button" onclick="document.getElementById("hide-display").style.display="none"">HIDE</button>
+    <button type="button" onclick="document.getElementById("hide-display").style.display="block">DISPLAY</button>
+       
+
+       <h3 id="hide-display"> this example demonstrates hide and display of content </h3>
+       <button type="button" onclick="document.getElementById('hide-display').style.display='none'">HIDE</button>
+       <button type="button" onclick="document.getElementById('hide-display').style.display='block'">DISPLAY</button>
+</body>
+</html>
+
+
+ -->
+
+
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <p> This is an example of adding multiple events Of different type to the same element </p>
+    <p> Click the following button to see the effect</p>
+    <button id="btn">Click Me</button>
+    <p id="para"></p>
+
+    <script>
+        function fun1() {
+            btn.style.width="50px";
+            btn.style.height="50px";
+            btn.style.background="yellow";
+            btn.style.color="blue";
+        }
+
+
+
+
+        function fun2() {
+          document.getElementById('para').innerHTML="This is second function";
+        }
+
+
+
+        function fun3() {
+            btn.style.width="";
+            btn.style.height="";
+            btn.style.background="green";
+            btn.style.color="white";
+        }
+
+
+        var mybtn=document.getElementById("btn");
+        mybtn.addEventListener("mouseover" ,fun1);
+        mybtn.addEventListener("click",fun2)
+  
+  </script>
+ </body>
+ </html>

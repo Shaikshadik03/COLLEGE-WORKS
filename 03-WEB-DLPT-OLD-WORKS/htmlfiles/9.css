@@ -1,0 +1,35 @@
+ h1{
+        color: aquamarine;
+        font-style: italic;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color: rgb(15, 16, 16);
+        text-align: center;
+        border-style:outset;
+        border-style: solid;
+        border-color: cyan;
+
+    }
+
+    h2{
+        color: aquamarine;
+        font-style: italic;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color: rgb(244, 10, 10);
+        
+
+    }
+
+    h6{
+        color: aquamarine;
+        font-style: italic;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color: rgb(15, 16, 16);
+        
+
+    }
+
+
+
+    .name{
+        color: blue;
+    }

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Compiled binaries
+*.exe
+*.out
+
+# Environment & IDE
+.env
+.vscode/
+.DS_Store
+Thumbs.db

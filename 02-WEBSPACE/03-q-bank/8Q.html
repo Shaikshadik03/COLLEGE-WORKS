@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>8Q </title>
+<style>
+/* "Flexbox = one-dimensional layout model. It arranges items in a row or column,
+    aligns them, and distributes space inside a container." */
+.container {
+  display: flex;                  /* "turns the container into a flex container" */
+  flex-direction: row;            /* "main axis direction: row | row-reverse | column | column-reverse" */
+  justify-content: space-between; /* "aligns items along MAIN axis: flex-start | center | flex-end | space-between | space-around" */
+  align-items: center;            /* "aligns items along CROSS axis: stretch | flex-start | center | flex-end" */
+  height: 200px;
+  background: #eee;
+}
+.box { width: 80px; height: 80px; background: teal; color: white; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+  </div>
+</body>
+</html>

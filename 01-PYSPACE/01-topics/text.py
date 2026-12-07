@@ -1,0 +1,5 @@
+x = input("entre something")
+y = input("entre something")
+print(type(x))
+print(type(y))
+print(x is y)

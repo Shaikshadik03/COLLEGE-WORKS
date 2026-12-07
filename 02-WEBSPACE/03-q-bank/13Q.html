@@ -1,0 +1,21 @@
+<script>
+// "VARIABLES: containers to store data."
+var a = 10;        // "var   : function scoped, can redeclare (old style)"
+let b = 20;        // "let   : block scoped, can reassign"
+const PI = 3.14;   // "const : block scoped, cannot reassign"
+
+// "PRIMITIVE DATA TYPES"
+let name = "Shadik";   // "String  : text inside quotes"
+let age = 18;          // "Number  : integers and decimals"
+let price = 99.5;      // "Number"
+let isStudent = true;  // "Boolean : true or false"
+
+document.write(name, typeof name);           //shadik string 
+document.write(age, typeof age);             // 18 number
+document.write(price, typeof price);         // 99.5 number
+document.write(isStudent, typeof isStudent); // true boolean
+
+b = 30;                // "let can be reassigned"
+console.log(b);        // 30
+// PI = 3.15;          // "ERROR: const cannot be reassigned"
+</script>

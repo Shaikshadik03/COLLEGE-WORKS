@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- "makes page responsive on mobile" -->
+<title>CSE Department</title>
+<style>
+/* "Box model: content + padding + border + margin. border-box includes padding in width" */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* "Typography + colors + background" */
+body { font-family: Arial, sans-serif; line-height: 1.6; background: #f4f6f8; color: #333; }
+
+/* "Element selector" */
+header { background: #1a237e; color: #fff; text-align: center; padding: 20px; }
+
+/* "Flexbox for navigation bar" */
+nav { display: flex; justify-content: center; gap: 20px; background: #3949ab; padding: 10px; }
+nav a { color: #fff; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+
+/* "Grid for department cards" */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+.card { background: #fff; padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+.card h3 { color: #1a237e; }
+
+footer { background: #1a237e; color: #fff; text-align: center; padding: 10px; }
+
+/* "Media queries make the layout responsive" */
+@media (max-width: 768px) { .cards { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) {
+  .cards { grid-template-columns: 1fr; }
+  nav { flex-direction: column; align-items: center; }
+}
+</style>
+</head>
+<body>
+  <header><h1>Department of CSE</h1><p>Malla Reddy University</p></header>
+  <nav>
+    <a href="#">Home</a><a href="#">Faculty</a><a href="#">Courses</a><a href="#">Contact</a>
+  </nav>
+  <section class="cards">
+    <div class="card"><h3>Faculty</h3><p>Experienced professors.</p></div>
+    <div class="card"><h3>Labs</h3><p>Modern computing labs.</p></div>
+    <div class="card"><h3>Placements</h3><p>Top company recruiters.</p></div>
+  </section>
+  <footer>&copy; 2026 MRU CSE Department</footer>
+</body>
+</html>

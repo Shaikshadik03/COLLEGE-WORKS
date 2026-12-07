@@ -1,0 +1,18 @@
+#Requirements to Clone Book My Show :
+
+name = input("entre your name: ")
+phone_number = input("entre your mobile number: ")
+show_date  = input("entre date of: ")
+show_time  = input("entre time : ")
+seat_numbeR = input("entre your seat number: ")
+movie_title  = input("entre your movie name : ")
+oder_of_food  = input("entre your order: ")
+theatre_name  = input("entre your name of theater: ")
+city  = input("entre your city name: ")
+mode_of_payment = input("entre your mode of pament: ")
+confirmation_of_payment  = input("confirm your order: ")
+print("                                             ")
+print("                                             ")
+print(f"MR{name}YOUR ORDER CONFIMED on {show_date}! 💖")
+print("Thanks for ordering !")
+print("we will reach out soon 🚀")

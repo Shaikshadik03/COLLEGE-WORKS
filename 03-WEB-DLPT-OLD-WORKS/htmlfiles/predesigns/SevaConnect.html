@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SevaConnect - Local Services</title>
+  <style>
+    /* Simple and Clean Design */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f4f4f4;
+    }
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    h1 {
+      color: #008080;
+      text-align: center;
+    }
+    .box {
+      background: #eef7f6;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 5px;
+    }
+    input, select, button {
+      width: 100%;
+      padding: 10px;
+      margin: 6px 0;
+      box-sizing: border-box;
+    }
+    button {
+      background-color: #008080;
+      color: white;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    button:hover {
+      background-color: #005959;
+    }
+    .card {
+      border: 1px solid #ddd;
+      background: #fff;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🤝 SevaConnect</h1>
+    <p style="text-align: center;">Find trusted local service workers near you with zero commission.</p>
+
+    <!-- SECTION 1: USER SEARCH -->
+    <div class="box">
+      <h3>🔍 Step 1: Find a Worker</h3>
+      
+      <label>Select Service:</label>
+      <select id="userCategory">
+        <option value="Plumber">Plumber (Water & Tap Repair)</option>
+        <option value="Electrician">Electrician (Wiring & Switch)</option>
+        <option value="Tutor">Home Tutor (Maths & Science)</option>
+        <option value="Cleaner">Home Cleaner (Deep Cleaning)</option>
+      </select>
+
+      <label>Your Area / Locality:</label>
+      <input type="text" id="userArea" placeholder="e.g. Indiranagar" value="Indiranagar">
+
+      <button onclick="findService()">Search Nearby Workers</button>
+    </div>
+
+    <!-- SECTION 2: RESULTS BOX -->
+    <div class="box">
+      <h3>📋 Step 2: Matched Workers Near You</h3>
+      <div id="resultsList">
+        <p>Click the search button above to see matched workers.</p>
+      </div>
+    </div>
+
+    <!-- SECTION 3: WORKER REGISTRATION -->
+    <div class="box">
+      <h3>🛠️ Step 3: Register as a Worker</h3>
+      
+      <label>Worker Full Name:</label>
+      <input type="text" id="newName" placeholder="e.g. Suresh Kumar">
+
+      <label>Service Type:</label>
+      <select id="newService">
+        <option value="Plumber">Plumber</option>
+        <option value="Electrician">Electrician</option>
+        <option value="Tutor">Home Tutor</option>
+        <option value="Cleaner">Home Cleaner</option>
+      </select>
+
+      <label>Your Area:</label>
+      <input type="text" id="newArea" placeholder="e.g. Indiranagar">
+
+      <label>Rate per Hour (₹):</label>
+      <input type="number" id="newRate" placeholder="e.g. 300">
+
+      <label>Phone Number:</label>
+      <input type="text" id="newPhone" placeholder="e.g. 9876543210">
+
+      <button onclick="addWorker()">Register Worker</button>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC (SIMPLE & EASY TO EXPLAIN) -->
+  <script>
+    // 1. Basic list of workers
+    let workers = [
+      { name: "Ramesh Sharma", service: "Plumber", area: "Indiranagar", rate: 350, phone: "98765 11111" },
+      { name: "Manjunath S", service: "Plumber", area: "Indiranagar", rate: 300, phone: "98765 22222" },
+      { name: "Anand Verma", service: "Electrician", area: "Koramangala", rate: 400, phone: "98765 33333" },
+      { name: "Pooja Hegde", service: "Tutor", area: "Indiranagar", rate: 500, phone: "98765 44444" },
+      { name: "Sunita Bai", service: "Cleaner", area: "Indiranagar", rate: 250, phone: "98765 55555" }
+    ];
+
+    // 2. Function to search workers
+    function findService() {
+      let chosenService = document.getElementById("userCategory").value;
+      let userArea = document.getElementById("userArea").value.toLowerCase();
+      let resultsDiv = document.getElementById("resultsList");
+
+      // Filter matching workers
+      let matched = workers.filter(function(w) {
+        return w.service === chosenService && w.area.toLowerCase().includes(userArea);
+      });
+
+      // If no workers found
+      if (matched.length === 0) {
+        resultsDiv.innerHTML = "<p>No workers found in this area. Try another area!</p>";
+        return;
+      }
+
+      // Display the matched workers
+      let htmlContent = "";
+      for (let i = 0; i < matched.length; i++) {
+        let w = matched[i];
+        htmlContent += `
+          <div class="card">
+            <h4>👤 ${w.name}</h4>
+            <p><b>Service:</b> ${w.service}</p>
+            <p><b>Area:</b> ${w.area}</p>
+            <p><b>Rate:</b> ₹${w.rate} / hour</p>
+            <p><b>Direct Phone:</b> 📞 ${w.phone}</p>
+          </div>
+        `;
+      }
+      resultsDiv.innerHTML = htmlContent;
+    }
+
+    // 3. Function to add new worker
+    function addWorker() {
+      let name = document.getElementById("newName").value;
+      let service = document.getElementById("newService").value;
+      let area = document.getElementById("newArea").value;
+      let rate = document.getElementById("newRate").value;
+      let phone = document.getElementById("newPhone").value;
+
+      if (!name || !area || !rate || !phone) {
+        alert("Please fill all details!");
+        return;
+      }
+
+      // Add to our list
+      workers.push({
+        name: name,
+        service: service,
+        area: area,
+        rate: rate,
+        phone: phone
+      });
+
+      alert("Worker registered successfully!");
+      
+      // Clear the form
+      document.getElementById("newName").value = "";
+      document.getElementById("newArea").value = "";
+      document.getElementById("newRate").value = "";
+      document.getElementById("newPhone").value = "";
+    }
+  </script>
+
+</body>
+</html>

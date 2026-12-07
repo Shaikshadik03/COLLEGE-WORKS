@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        .card{
+            background-color: blue;
+            border: 0px dashed black;
+            padding: 20px;
+            text-align: center;
+        }
+        .courses{
+            display: grid;
+            grid-template-columns: repeat(3,2fr);
+            gap: 15px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center; color: brown; font-family: Georgia, 'Times New Roman', Times, serif;">Grid  </h1>
+
+    <div class="courses">
+          <div class="card">1</div>
+          <div class="card">2</div>
+          <div class="card">3</div>
+          <div class="card">4</div>
+          <div class="card">5</div>
+          <div class="card">6</div>
+    </div>
+    
+</body>
+</html>

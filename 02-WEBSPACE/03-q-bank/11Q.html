@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* (a) "CSS Grid is a TWO-dimensional layout system (rows AND columns together).
+    Why use it: easy rows/columns, no floats, gap control, responsive layouts." */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* "3 equal columns" */
+  grid-template-rows: repeat(2, 120px);  /* "2 rows" -> 2x3 = 6 cards */
+  gap: 15px;
+  padding: 20px;
+}
+
+/* (b) "Course cards" */
+.card {
+  display: flex; align-items: center; justify-content: center;
+  background: #1976d2; color: white; font-size: 20px; border-radius: 8px;
+}
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JS</div>
+    <div class="card">Bootstrap</div>
+    <div class="card">React</div>
+    <div class="card">Angular</div>
+  </div>
+</body>
+</html>

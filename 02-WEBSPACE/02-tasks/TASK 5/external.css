@@ -1,0 +1,17 @@
+h1{
+    color: brown;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+table{
+    border: 6px solid green;
+    border-collapse: collapse;
+    width: 99%;
+
+}
+th,td{
+    border: 4px solid rgb(241, 5, 5);
+    border-collapse: collapse;
+    width: 33%;
+
+}
